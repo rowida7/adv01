@@ -1,4 +1,5 @@
-﻿using System.Numerics;
+﻿using System.Data;
+using System.Numerics;
 
 namespace adv01
 { 
@@ -53,6 +54,9 @@ namespace adv01
 
             //Q7: What is the 'struct' constraint? Write an example.
             // a constrain that determine that the type of genertic should be only struct 
+
+            //Q8: What is the 'class' constraint? Write an example.
+            /// a constrain that determine that the type of genertic should be only class 
             #endregion
 
 
