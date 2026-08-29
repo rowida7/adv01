@@ -50,6 +50,9 @@ namespace adv01
 
             //Q6: What is a generic interface? Write IRepository<T>. 
             // it's an interface that declare generic CRUD
+
+            //Q7: What is the 'struct' constraint? Write an example.
+            // a constrain that determine that the type of genertic should be only struct 
             #endregion
 
 
