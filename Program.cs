@@ -78,6 +78,12 @@ namespace adv01
 
             //Q12: How do you apply multiple constraints? Write an example.
             // add the primary => secondary => constructor constrains in order
+
+            //Q13: What does the 'default' keyword do in generics?
+            // it return a default value base on the type
+            // null => referenc type
+            // 0 => numerical
+            // false => boolean
             #endregion
 
         }
