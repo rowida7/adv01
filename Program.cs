@@ -4,13 +4,34 @@ namespace adv01
 { 
     internal class Program
     {
-        //Q4: Write Swap<T> method.
+        #region Q4: Write Swap<T> method.
         public static void Swap<T>(ref T a, ref T b)
         {
             T temp = a;
             a = b;
             b = temp;
         }
+        #endregion
+
+        #region Q5: Write a generic method FindMax<T> that finds maximum value
+        public static T FindMax<T>(T[] items) where T : IComparable<T>
+        {
+            if (items is not null && items.Length > 0)
+            {
+                T max = items[0];
+                foreach (T item in items)
+                {
+                    if (item.CompareTo(max)>0)
+                    {
+                        max = item;
+                    }
+                }
+                return max;
+            }
+
+            return default;
+        }
+        #endregion
         static void Main(string[] args)
         {
             #region Theorical
@@ -26,6 +47,14 @@ namespace adv01
             int x = 8, y = 9;
             Swap<int>(ref x, ref y);
             #endregion
+
+
+            //Q5
+            int[] list = [2, 5, 7, 32, 1, 22, 4];
+            Console.WriteLine( FindMax<int>(list));
+
+            string[] names = ["Basel", "Ahmed", "Khaled", "Zena", "Ola"];
+            Console.WriteLine(FindMax<string>(names));
 
         }
     }
