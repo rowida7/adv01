@@ -61,6 +61,10 @@ namespace adv01
             //Q9: What is the 'new()' constraint? Write an example.
             // parameterless constructor constrain
             Container<Pair<int, string>> container = new Container<Pair<int, string>>();
+
+
+            //Q10: What is the interface constraint? Write an example.
+            // a constrain that allow only types that implement specific interface
             #endregion
 
 
