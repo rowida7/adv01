@@ -75,6 +75,9 @@ namespace adv01
 
             //Q11: What is the base class constraint? Write an example.
             //T must inherit from a specific class.
+
+            //Q12: How do you apply multiple constraints? Write an example.
+            // add the primary => secondary => constructor constrains in order
             #endregion
 
         }
