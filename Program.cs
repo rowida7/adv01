@@ -35,7 +35,7 @@ namespace adv01
         #endregion
         static void Main(string[] args)
         {
-            #region Theorical
+            #region Questions
             //Q1: What is a generic class? Why use generics ?
             // a class that accept any type of data that is being detected in compilation
             // Code Reusablility, type saftey, Better Performance, Cleaner Code
@@ -48,6 +48,12 @@ namespace adv01
             int x = 8, y = 9;
             Swap<int>(ref x, ref y);
 
+            //Q5:
+            int[] list = [2, 5, 7, 32, 1, 22, 4];
+            Console.WriteLine(FindMax<int>(list));
+
+            string[] names = ["Basel", "Ahmed", "Khaled", "Zena", "Ola"];
+            Console.WriteLine(FindMax<string>(names));
 
             //Q6: What is a generic interface? Write IRepository<T>. 
             // it's an interface that declare generic CRUD
@@ -65,15 +71,11 @@ namespace adv01
 
             //Q10: What is the interface constraint? Write an example.
             // a constrain that allow only types that implement specific interface
+
+
+            //Q11: What is the base class constraint? Write an example.
+            //T must inherit from a specific class.
             #endregion
-
-
-            //Q5
-            int[] list = [2, 5, 7, 32, 1, 22, 4];
-            Console.WriteLine( FindMax<int>(list));
-
-            string[] names = ["Basel", "Ahmed", "Khaled", "Zena", "Ola"];
-            Console.WriteLine(FindMax<string>(names));
 
         }
     }
