@@ -84,6 +84,16 @@ namespace adv01
             // null => referenc type
             // 0 => numerical
             // false => boolean
+
+
+            // Q14
+            SafeList<int> numbers = new SafeList<int>();
+
+            numbers.Add(10);
+            numbers.Add(20);
+
+            Console.WriteLine(numbers.GetById(0)); 
+            Console.WriteLine(numbers.GetById(10));
             #endregion
 
         }
