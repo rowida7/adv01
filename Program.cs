@@ -56,7 +56,11 @@ namespace adv01
             // a constrain that determine that the type of genertic should be only struct 
 
             //Q8: What is the 'class' constraint? Write an example.
-            /// a constrain that determine that the type of genertic should be only class 
+            // a constrain that determine that the type of genertic should be only class 
+
+            //Q9: What is the 'new()' constraint? Write an example.
+            // parameterless constructor constrain
+            Container<Pair<int, string>> container = new Container<Pair<int, string>>();
             #endregion
 
 

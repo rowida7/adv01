@@ -5,8 +5,9 @@ using System.Text;
 namespace adv01
 {
     //Q2: Write a generic class Container<T> with Add and Get methods.
-    
-    internal class Container<T> where T : class //struct //Q7:struct constrain // Q8:class constrain
+
+    //Q7:struct constrain // Q8:class constrain //Q9:'new()' constraint
+    internal class Container<T> where T : class , new()//struct 
     {
         private T Vlaue;
         public void Add(T value)
