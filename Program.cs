@@ -93,7 +93,41 @@ namespace adv01
             numbers.Add(20);
 
             Console.WriteLine(numbers.GetById(0)); 
-            Console.WriteLine(numbers.GetById(10));
+            //Console.WriteLine(numbers.GetById(10));
+
+
+            //Q15: What is covariance? Explain the 'out' keyword.
+            //Q16: What is contravariance? Explain the 'in' keyword.
+            //Q17: What is the difference between covariance and contravariance?
+
+            //allowing T type to be accepted or not based on In/Out Keyword
+
+
+
+
+            //Q18: How do static members work in generic types?
+            // it's independent for each type
+            Container<int>.Counter++;
+            Container<int>.Counter++;
+            Container<int>.Counter++;
+            Console.WriteLine(Container<int>.Counter);
+            Container<string>.Counter++;
+            Console.WriteLine(Container<string>.Counter);
+
+            //Q19: How can you inherit from a generic class?
+            //it inherite the class and determine the type or inherite it as generic
+
+
+            //Q20
+            Cache<string, string> cache = new();
+
+            cache.Add("name", "John");
+
+            Console.WriteLine(cache.Get("name"));     
+            Console.WriteLine(cache.Contains("name"));
+            cache.Remove("name");
+
+            Console.WriteLine(cache.Contains("name"));
             #endregion
 
         }

@@ -21,5 +21,8 @@ namespace adv01
         {
             return Vlaue;   
         }
+
+        public static int Counter = 0;
+        public Container() { Counter++; }
     }
 }
