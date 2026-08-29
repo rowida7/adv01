@@ -46,6 +46,10 @@ namespace adv01
             // a method that accept any type that is specified on call
             int x = 8, y = 9;
             Swap<int>(ref x, ref y);
+
+
+            //Q6: What is a generic interface? Write IRepository<T>. 
+            // it's an interface that declare generic CRUD
             #endregion
 
 
